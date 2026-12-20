@@ -1,6 +1,6 @@
 {
   "about": "Über mich",
-  "about-intro": "Full-Stack-Softwareingenieur mit Schwerpunkt auf Android-Entwicklung (Kotlin, Jetpack Compose) und Backend-Microservices (Java/Spring Boot, Node.js).<br/>Hat ein Auto-Pay-Zahlungssystem komplett eigenständig entworfen und produktionssicher gemacht, das wiederkehrende Zahlungen verarbeitet.",
+  "about-intro": "Bei Amazon (BCT Consulting) entwickle ich Dienste für Rechnungen, Zahlungen und den Kontenabgleich.<br />Zuvor entwickelte ich bei Onsurity Technologies das Backend und die Android-Abläufe für wiederkehrende Zahlungen.",
   "about-tagline": "Entwickelt Android-Apps und Backend-Microservices, die schnell, sicher und zuverlässig sind.",
   "back-to-home": "Zurück zur Startseite",
   "original-concept-by": "Ursprünglich erstellt von",
@@ -12,7 +12,7 @@
   "location-value": "Indien",
   "get-in-touch": "Schreib mir",
   "go-to": "Gehe zu",
-  "job-title": "Full-Stack Softwareentwickler",
+  "job-title": "Amazon (BCT Consulting)",
   "lets-work-together": "Lass' uns zusammen arbeiten!",
   "legal": "Impressum",
   "live-view": "Live-Ansicht",

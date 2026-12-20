@@ -125,16 +125,18 @@ const SERVICES_DE = [
 ] as const satisfies { name: string }[];
 
 const EXPERIENCE_EN = [
-  { name: "SDE @ Onsurity Technologies · 2025 – Present" },
-  { name: "Full-Stack Intern @ Onsurity · 2024 – 2025" },
-  { name: "Freelance Android Developer · 2025" },
-] as const satisfies { name: string }[];
+  { name: "Amazon (BCT Consulting)", role: "Backend Software Engineer · Oct 2026 – Present" },
+  { name: "Onsurity Technologies", role: "Software Development Engineer · May 2025 – Aug 2026" },
+  { name: "Onsurity Technologies", role: "Backend Intern · Jun 2024 – Feb 2025" },
+  { name: "Freelance", role: "Android Developer · 2025" },
+];
 
 const EXPERIENCE_DE = [
-  { name: "SDE @ Onsurity Technologies · seit 2025" },
-  { name: "Full-Stack-Praktikum @ Onsurity · 2024 – 2025" },
-  { name: "Freelance Android-Entwickler · 2025" },
-] as const satisfies { name: string }[];
+  { name: "Amazon (BCT Consulting)", role: "Backend-Entwickler · seit Okt. 2026" },
+  { name: "Onsurity Technologies", role: "Softwareentwickler · Mai 2025 – Aug. 2026" },
+  { name: "Onsurity Technologies", role: "Backend-Praktikum · Juni 2024 – Feb. 2025" },
+  { name: "Freiberuflich", role: "Android-Entwickler · 2025" },
+];
 
 const services = computed(() => {
   return locale.value === "en" ? SERVICES_EN : SERVICES_DE;
@@ -181,10 +183,21 @@ const experience = computed(() => {
           />
         </div>
         <div class="box-services-list box-services-list-compact">
-          <div class="box-services-list-item" v-for="(item, index) in experience" :key="item.name">
-            <p class="box-services-list-item-name">
+          <div class="box-services-list-item" v-for="(item, index) in experience" :key="item.role">
+            <p class="box-services-list-item-name employer">
               <AppearingText
                 :text="item.name"
+                :steps="1"
+                :duration="0.35"
+                @timeline:created="
+                  (tl: gsap.core.Timeline) =>
+                    handleTimelineCreated(tl, 0.3 + services.length * 0.1 + index * 0.1)
+                "
+              />
+            </p>
+            <p class="box-services-list-item-name role">
+              <AppearingText
+                :text="item.role"
                 :steps="1"
                 :duration="0.35"
                 @timeline:created="
@@ -303,7 +316,17 @@ const experience = computed(() => {
     gap: var(--space-xxs);
 
     &-compact {
-      gap: 2px;
+      gap: 5px;
+
+      .employer {
+        font-weight: 700;
+        color: var(--color-text-cyan-400);
+      }
+
+      .role {
+        font-size: var(--font-size-xs);
+        opacity: 0.88;
+      }
     }
 
     &-item {

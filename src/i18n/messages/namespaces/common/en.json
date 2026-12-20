@@ -1,6 +1,6 @@
 {
   "about": "About",
-  "about-intro": "Full-Stack Software Engineer specializing in Android development (Kotlin, Jetpack Compose) and backend microservices (Java/Spring Boot, Node.js).<br />Solo-designed and shipped a payments auto-pay system end-to-end, now processing recurring transactions in production.",
+  "about-intro": "I work on finance automation at Amazon (BCT Consulting), building services for invoicing, payments and reconciliation.<br />Previously at Onsurity Technologies, I built the backend and Android app flows for recurring payments.",
   "about-tagline": "Builds Android apps and backend microservices that are fast, secure, and reliable in production.",
   "back-to-home": "Back to home",
   "original-concept-by": "Originally created by",
@@ -12,7 +12,7 @@
   "location-value": "India",
   "get-in-touch": "Get in touch",
   "go-to": "Go to",
-  "job-title": "Full-Stack Software Engineer",
+  "job-title": "Amazon (BCT Consulting)",
   "lets-work-together": "Let's work<br/>together!",
   "legal": "Legal Notice",
   "live-view": "Live View",
