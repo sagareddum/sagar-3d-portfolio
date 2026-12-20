@@ -1,6 +1,19 @@
 import type { Locale } from "../../i18n/types";
 
-export const projectIds = ["auto-pay", "karya-siddhi", "bloom-wellness", "helmet-detection", "billing-app", "portfolio-builder"];
+export const projectIds = [
+  "auto-pay",
+  "karya-siddhi",
+  "bloom-wellness",
+  "helmet-detection",
+  "billing-app",
+  "portfolio-builder",
+  "virtual-try-on",
+  "sd-purchases",
+  "sd-stores",
+  "roadledger",
+  "listenresearch",
+  "wise-old-words",
+];
 
 function simplifyModules(glob: Record<string, any>) {
   const result: Record<string, any> = {};

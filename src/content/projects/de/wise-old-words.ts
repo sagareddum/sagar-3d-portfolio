@@ -1,0 +1,21 @@
+import type { ProjectContent } from "../../types";
+
+export default {
+  title: "Wise Old Words",
+  theme: "light",
+  tags: ["html"],
+  description:
+    "Die Website stellt den YouTube-Uploader Wise Old Words vor und stellt seine Datenschutzerklärung bereit.",
+  source: "https://github.com/sagareddum/wiseoldwords",
+  sourceLabel: "GitHub",
+  components: [
+    {
+      type: "media",
+      props: {
+        type: "image",
+        src: "/projects/wise-old-words.svg",
+        alt: "Website für einen YouTube-Uploader",
+      },
+    },
+  ],
+} satisfies ProjectContent;

@@ -44,4 +44,40 @@ export default [
     thumbnail: thumbnailPortfolioBuilder,
     description: "Portfolio-Website-Generator",
   },
+  {
+    title: "Virtual Try-On",
+    slug: "virtual-try-on",
+    thumbnail: "/projects/virtual-try-on.svg",
+    description: "Virtuelle Anprobe per Webcam",
+  },
+  {
+    title: "SD Purchases",
+    slug: "sd-purchases",
+    thumbnail: "/projects/sd-purchases.svg",
+    description: "Rechnungen und offene Beträge",
+  },
+  {
+    title: "SD Stores",
+    slug: "sd-stores",
+    thumbnail: "/projects/sd-stores.svg",
+    description: "Verkauf und Personal in mehreren Filialen",
+  },
+  {
+    title: "RoadLedger",
+    slug: "roadledger",
+    thumbnail: "/projects/roadledger.svg",
+    description: "Gemeinsame Autokosten",
+  },
+  {
+    title: "ListenResearch",
+    slug: "listenresearch",
+    thumbnail: "/projects/listenresearch.svg",
+    description: "Fachartikel als Podcasts",
+  },
+  {
+    title: "Wise Old Words",
+    slug: "wise-old-words",
+    thumbnail: "/projects/wise-old-words.svg",
+    description: "Website für einen YouTube-Uploader",
+  },
 ] as const satisfies ProjectPreview[];

@@ -27,6 +27,11 @@ const classes = computed(() => ["tag", `tag-variant-${props.variant}`]);
   }
 
   &-variant {
+    &-flutter {
+      background-color: #b9e7ff;
+      color: #12355b;
+    }
+
     &-three {
       background-color: #ed9c55;
       color: #492708;

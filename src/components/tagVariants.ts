@@ -1,4 +1,5 @@
 export type TagVariant =
+  | "flutter"
   | "three"
   | "websockets"
   | "react"
@@ -28,6 +29,7 @@ export type TagVariant =
   | "typescript";
 
 export const tagLabels = {
+  flutter: "Flutter",
   three: "Three.js",
   websockets: "WebSockets",
   react: "React",

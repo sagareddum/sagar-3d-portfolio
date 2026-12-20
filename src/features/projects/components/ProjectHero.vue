@@ -47,7 +47,7 @@ watch(projectId, () => {
         data-cursor="arrow-external"
       >
         <Button renderAs="div" variant="border" class="children-unclickable" data-hoversound="hover">{{
-          t("source-code")
+          content.sourceLabel ?? t("source-code")
         }}</Button>
       </Link>
     </div>
