@@ -13,8 +13,16 @@ export default {
       type: "media",
       props: {
         type: "image",
-        src: "/projects/roadledger.svg",
-        alt: "Gemeinsame Autokosten",
+        src: "/projects/roadledger.webp",
+        alt: "Fahrtkosten teilen — RoadLedger",
+        expandable: true,
+      },
+    },
+    {
+      type: "text",
+      props: {
+        title: "Fahrtkosten teilen",
+        text: "Im Beispiel zahlt Asha ₹1.800 für Kraftstoff und Ravi ₹600 für Maut. Bei gleichen Anteilen von je ₹1.200 zahlt Ravi noch ₹600 an Asha. Nur angemeldete Eigentümer sehen die Daten in Firebase.",
       },
     },
   ],

@@ -11,8 +11,25 @@ export default {
       type: "media",
       props: {
         type: "image",
-        src: "/projects/sd-stores.svg",
-        alt: "Sales and staff across stores",
+        src: "/projects/sd-stores.webp",
+        alt: "From a sale to payroll — SD Stores",
+        expandable: true,
+      },
+    },
+    {
+      type: "text",
+      props: {
+        title: "From a sale to payroll",
+        text: "The prototype shows a typical day with sample figures. Workers log sales against a counter. Managers review totals and close the store. Cloud Functions calculate bonuses, and the owner reviews the weekly payouts across stores.",
+      },
+    },
+    {
+      type: "media",
+      props: {
+        type: "image",
+        src: "/projects/stores-flow.webp",
+        alt: "From a sale to payroll · Architecture",
+        expandable: true,
       },
     },
   ],

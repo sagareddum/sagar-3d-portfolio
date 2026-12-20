@@ -47,37 +47,37 @@ export default [
   {
     title: "Virtual Try-On",
     slug: "virtual-try-on",
-    thumbnail: "/projects/virtual-try-on.svg",
+    thumbnail: "/projects/virtual-try-on.webp",
     description: "Live garment previews",
   },
   {
     title: "SD Purchases",
     slug: "sd-purchases",
-    thumbnail: "/projects/sd-purchases.svg",
+    thumbnail: "/projects/sd-purchases.webp",
     description: "Supplier invoices and balances",
   },
   {
     title: "SD Stores",
     slug: "sd-stores",
-    thumbnail: "/projects/sd-stores.svg",
+    thumbnail: "/projects/sd-stores.webp",
     description: "Sales and staff across stores",
   },
   {
     title: "RoadLedger",
     slug: "roadledger",
-    thumbnail: "/projects/roadledger.svg",
+    thumbnail: "/projects/roadledger.webp",
     description: "Shared car expenses",
   },
   {
     title: "ListenResearch",
     slug: "listenresearch",
-    thumbnail: "/projects/listenresearch.svg",
+    thumbnail: "/projects/listenresearch.webp",
     description: "Research papers as podcasts",
   },
   {
     title: "Wise Old Words",
     slug: "wise-old-words",
-    thumbnail: "/projects/wise-old-words.svg",
+    thumbnail: "/projects/wise-old-words.webp",
     description: "YouTube uploader website",
   },
 ] as const satisfies ProjectPreview[];

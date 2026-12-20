@@ -13,8 +13,16 @@ export default {
       type: "media",
       props: {
         type: "image",
-        src: "/projects/listenresearch.svg",
-        alt: "Research papers as podcasts",
+        src: "/projects/listenresearch.webp",
+        alt: "From paper to podcast — ListenResearch",
+        expandable: true,
+      },
+    },
+    {
+      type: "text",
+      props: {
+        title: "From paper to podcast",
+        text: "PyMuPDF extracts the paper’s text. Gemini outlines the findings and writes a dialogue between Alex and Jordan. Speech synthesis gives each host a distinct voice, and pydub combines their turns into an MP3. The sample exchange shows how the hosts explain attention.",
       },
     },
   ],

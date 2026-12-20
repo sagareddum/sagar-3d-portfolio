@@ -11,8 +11,25 @@ export default {
       type: "media",
       props: {
         type: "image",
-        src: "/projects/sd-stores.svg",
-        alt: "Verkauf und Personal in mehreren Filialen",
+        src: "/projects/sd-stores.webp",
+        alt: "Vom Verkauf zur Abrechnung — SD Stores",
+        expandable: true,
+      },
+    },
+    {
+      type: "text",
+      props: {
+        title: "Vom Verkauf zur Abrechnung",
+        text: "Der Prototyp zeigt Beispieldaten. Mitarbeitende erfassen Verkäufe pro Kasse. Die Filialleitung prüft die Summen und schließt den Tag ab. Cloud Functions berechnen Boni, die der Inhaber für alle Filialen prüft.",
+      },
+    },
+    {
+      type: "media",
+      props: {
+        type: "image",
+        src: "/projects/stores-flow.webp",
+        alt: "Vom Verkauf zur Abrechnung · Architektur",
+        expandable: true,
       },
     },
   ],

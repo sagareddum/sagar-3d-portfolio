@@ -13,6 +13,7 @@ export interface Props {
   src: string;
   alt?: string;
   caption?: string;
+  expandable?: boolean;
   index: number;
 }
 
@@ -55,8 +56,11 @@ onMounted(async () => {
 <template>
   <div :class="wrapperClasses" ref="wrapperRef">
     <div class="project-media-content" ref="mediaContentRef">
+      <a v-if="props.expandable && props.type === 'image'" :href="props.src" target="_blank" rel="noopener" class="project-media-full">
+        <img :src="props.src" :alt="props.alt" loading="lazy" class="project-media-image" ref="mediaRef" />
+      </a>
       <img
-        v-if="props.type === 'image'"
+        v-else-if="props.type === 'image'"
         :src="props.src"
         :alt="props.alt"
         loading="lazy"
@@ -152,6 +156,12 @@ onMounted(async () => {
         font-size: var(--font-size-md);
       }
     }
+  }
+
+  &-full {
+    display: block;
+    height: 100%;
+    cursor: zoom-in;
   }
 
   &-image {

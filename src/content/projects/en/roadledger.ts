@@ -13,8 +13,16 @@ export default {
       type: "media",
       props: {
         type: "image",
-        src: "/projects/roadledger.svg",
-        alt: "Shared car expenses",
+        src: "/projects/roadledger.webp",
+        alt: "Splitting a trip — RoadLedger",
+        expandable: true,
+      },
+    },
+    {
+      type: "text",
+      props: {
+        title: "Splitting a trip",
+        text: "In this example, Asha spends ₹1,800 on fuel and Ravi pays ₹600 in tolls. An equal split comes to ₹1,200 each, so Ravi pays Asha ₹600. Only signed-in owners can see the shared records in Firebase.",
       },
     },
   ],
